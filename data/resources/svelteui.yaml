@@ -15,7 +15,7 @@ description:
   en: "Mantine-inspired Svelte components: 40+ in the core package, with
     token-based theming and dark mode."
 added: 2026-11-17
-last_checked: 2026-11-17
+last_checked: 2026-11-30
 status: active
 notes: "Scout, aprovado em lote pelo Matheus (ADR 0014). Fonte: redirecionamento
   de svelteui.js.org. Lida: https://npmjs.com/package/@svelteuidev/core e índice

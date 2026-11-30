@@ -15,7 +15,7 @@ description:
   en: Design system shipped in both React and Angular, generated from a single
     shared contract.
 added: 2026-11-17
-last_checked: 2026-11-17
+last_checked: 2026-11-30
 status: active
 notes: "Scout, aprovado em lote pelo Matheus (ADR 0014). Fonte:
   alexpate/awesome-design-systems. Lida: https://arena.dravensoft.org"

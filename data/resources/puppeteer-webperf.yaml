@@ -14,7 +14,7 @@ description:
   pt: Exemplos de como automatizar testes de desempenho web com Puppeteer.
   en: Examples of automating web performance testing with Puppeteer.
 added: 2026-11-17
-last_checked: 2026-11-17
+last_checked: 2026-11-30
 status: active
 notes: "Scout, aprovado em lote pelo Matheus (ADR 0014). Fonte:
   davidsonfellipe/awesome-wpo. Lida:

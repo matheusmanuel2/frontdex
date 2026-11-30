@@ -12,7 +12,7 @@ description:
   pt: Linguagem de programação mínima voltada a UI, pensada para web designers.
   en: Minimal, UI-focused programming language made for web designers.
 added: 2026-11-17
-last_checked: 2026-11-17
+last_checked: 2026-11-30
 status: active
 notes: "Scout, aprovado em lote pelo Matheus (ADR 0014). Fonte:
   bradtraversy/design-resources-for-developers. Lida: https://uilang.com/.

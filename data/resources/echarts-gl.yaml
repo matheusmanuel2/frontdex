@@ -13,7 +13,7 @@ description:
   pt: Extensão do Apache ECharts que adiciona globos e gráficos em 3D.
   en: Apache ECharts extension pack that adds globe visualization and 3D plots.
 added: 2026-11-17
-last_checked: 2026-11-17
+last_checked: 2026-11-30
 status: active
 notes: "Scout, aprovado em lote pelo Matheus (ADR 0014). Fonte:
   hal9ai/awesome-dataviz. Lida: https://github.com/ecomfe/echarts-gl"

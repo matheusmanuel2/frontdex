@@ -14,7 +14,7 @@ description:
   pt: Eventos de toque rápidos para React, sem o atraso do clique no celular.
   en: Fast touch events for React, removing the mobile click delay.
 added: 2026-11-17
-last_checked: 2026-11-17
+last_checked: 2026-11-30
 status: active
 notes: "Scout, aprovado em lote pelo Matheus (ADR 0014). Fonte:
   brillout/awesome-react-components. Lida:

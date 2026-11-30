@@ -12,7 +12,7 @@ description:
   en: Color palette generator for UI designers, with uniform shades and color
     scales.
 added: 2026-11-17
-last_checked: 2026-11-17
+last_checked: 2026-11-30
 status: active
 notes: "Scout, aprovado em lote pelo Matheus (ADR 0014). Fonte:
   Siddharth11/Colorful. Lida: https://atmos.style/"

@@ -15,7 +15,7 @@ description:
   en: Accessible slider and carousel written in TypeScript, with no dependencies
     and no Lighthouse errors.
 added: 2026-11-17
-last_checked: 2026-11-17
+last_checked: 2026-11-30
 status: active
 notes: "Scout, aprovado em lote pelo Matheus (ADR 0014). Fonte:
   bradtraversy/design-resources-for-developers. Lida: https://splidejs.com"

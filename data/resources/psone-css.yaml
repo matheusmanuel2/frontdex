@@ -13,7 +13,7 @@ description:
   pt: Framework CSS no estilo do PlayStation 1, inspirado no NES.css.
   en: PS1-style CSS framework, inspired by NES.css.
 added: 2026-11-17
-last_checked: 2026-11-17
+last_checked: 2026-11-30
 status: active
 notes: "Scout, aprovado em lote pelo Matheus (ADR 0014). Fonte:
   bradtraversy/design-resources-for-developers, swyxio/spark-joy. Lida:

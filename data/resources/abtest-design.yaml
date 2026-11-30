@@ -7,10 +7,13 @@ tags: [ ab-testing ]
 pricing: TODO
 open_source: false
 description:
-  pt: "Resultados de testes A/B de apps conhecidos, com o que mudou e o efeito na conversão. Prova antes de opinião."
-  en: "A/B test results from well-known apps, showing what changed and the effect on conversion. Evidence over opinion."
+  pt: "Resultados de testes A/B de apps conhecidos, com o que mudou e o efeito na
+    conversão. Prova antes de opinião."
+  en: "A/B test results from well-known apps, showing what changed and the effect
+    on conversion. Evidence over opinion."
 added: 2026-11-12
-last_checked: 2026-11-17
+last_checked: 2026-11-30
 status: draft
-notes: "Site abriu em 2026-11-17 (import Design Holy Grail): coleção curada de resultados de A/B tests. Pricing por confirmar."
+notes: "Site abriu em 2026-11-17 (import Design Holy Grail): coleção curada de
+  resultados de A/B tests. Pricing por confirmar."
 id: 2

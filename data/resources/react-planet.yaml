@@ -13,7 +13,7 @@ description:
   pt: Menus circulares para React, com submenus que se abrem em órbita.
   en: Circular menus for React, with submenus that open in orbit.
 added: 2026-11-17
-last_checked: 2026-11-17
+last_checked: 2026-11-30
 status: active
 notes: "Scout, aprovado em lote pelo Matheus (ADR 0014). Fonte:
   brillout/awesome-react-components. Lida:

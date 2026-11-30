@@ -15,7 +15,7 @@ description:
   en: Extensible Rust-based platform for compiling and minifying JavaScript, the
     base for fast dev tooling.
 added: 2026-11-17
-last_checked: 2026-11-17
+last_checked: 2026-11-30
 status: active
 notes: "Scout, aprovado em lote pelo Matheus (ADR 0014). Fonte:
   davidsonfellipe/awesome-wpo. Lida: https://swc.rs/"

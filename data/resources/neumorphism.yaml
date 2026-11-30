@@ -13,7 +13,7 @@ description:
   pt: Gera cores, gradientes e sombras em CSS para testar o estilo neumorphism.
   en: Generates CSS colors, gradients and shadows to try out the neumorphism style.
 added: 2026-11-17
-last_checked: 2026-11-17
+last_checked: 2026-11-30
 status: active
 notes: "Scout, aprovado em lote pelo Matheus (ADR 0014). Fonte:
   brillout/awesome-react-components. Lida: https://use-key-capture.netlify.app/"

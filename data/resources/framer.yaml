@@ -13,7 +13,7 @@ description:
   en: Website builder with a design agent that goes from idea to launch, with
     hosting, CMS and analytics built in.
 added: 2026-11-17
-last_checked: 2026-11-17
+last_checked: 2026-11-30
 status: active
 notes: "Scout, aprovado em lote pelo Matheus (ADR 0014). Fonte:
   bradtraversy/design-resources-for-developers, goabstract/Awesome-Design-Tools,

@@ -13,7 +13,7 @@ description:
   pt: Otimizador de CSS para Node.js e para o navegador.
   en: CSS optimizer for Node.js and the browser.
 added: 2026-11-17
-last_checked: 2026-11-17
+last_checked: 2026-11-30
 status: active
 notes: "Scout, aprovado em lote pelo Matheus (ADR 0014). Fonte:
   davidsonfellipe/awesome-wpo. Lida: https://clean-css.github.io/"

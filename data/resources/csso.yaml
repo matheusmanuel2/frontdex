@@ -13,7 +13,7 @@ description:
   pt: Minificador de CSS que também aplica otimizações estruturais.
   en: CSS minifier that also applies structural optimizations.
 added: 2026-11-17
-last_checked: 2026-11-17
+last_checked: 2026-11-30
 status: active
 notes: "Scout, aprovado em lote pelo Matheus (ADR 0014). Fonte:
   davidsonfellipe/awesome-wpo. Lida: https://css.github.io/csso/csso.html"

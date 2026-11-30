@@ -14,7 +14,7 @@ description:
   pt: Mostra quanto as imagens pesam numa página web.
   en: Shows how much image weight a web page carries.
 added: 2026-11-17
-last_checked: 2026-11-17
+last_checked: 2026-11-30
 status: active
 notes: "Scout, aprovado em lote pelo Matheus (ADR 0014). Fonte:
   davidsonfellipe/awesome-wpo. Lida: https://github.com/addyosmani/tmi"

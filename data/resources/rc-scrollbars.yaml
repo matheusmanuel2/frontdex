@@ -13,7 +13,7 @@ description:
   pt: Barras de rolagem customizáveis para React, com eventos de scroll.
   en: Customizable scrollbars for React, with scroll events.
 added: 2026-11-17
-last_checked: 2026-11-17
+last_checked: 2026-11-30
 status: active
 notes: "Scout, aprovado em lote pelo Matheus (ADR 0014). Fonte:
   brillout/awesome-react-components. Lida: https://rc-scrollbars.vercel.app/"

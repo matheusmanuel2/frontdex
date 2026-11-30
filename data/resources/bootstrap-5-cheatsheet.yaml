@@ -13,7 +13,7 @@ description:
   pt: Lista interativa das classes, variáveis e mixins do Bootstrap 5.
   en: Interactive list of Bootstrap 5 classes, variables and mixins.
 added: 2026-11-17
-last_checked: 2026-11-17
+last_checked: 2026-11-30
 status: active
 notes: "Scout, aprovado em lote pelo Matheus (ADR 0014). Fonte:
   bradtraversy/design-resources-for-developers. Lida:

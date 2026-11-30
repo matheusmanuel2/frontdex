@@ -15,7 +15,7 @@ description:
   en: Turns code into images with syntax themes, an optional background and a
     light or dark window.
 added: 2026-11-17
-last_checked: 2026-11-17
+last_checked: 2026-11-30
 status: active
 notes: "Scout, aprovado em lote pelo Matheus (ADR 0014). Fonte:
   brillout/awesome-react-components. Lida:

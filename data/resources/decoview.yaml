@@ -14,7 +14,7 @@ description:
   pt: Biblioteca de gráficos animados em arco para Android.
   en: Charting library of animated arcs for Android.
 added: 2026-11-17
-last_checked: 2026-11-17
+last_checked: 2026-11-30
 status: active
 notes: "Scout, aprovado em lote pelo Matheus (ADR 0014). Fonte:
   hal9ai/awesome-dataviz. Lida:

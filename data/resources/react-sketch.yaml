@@ -13,7 +13,7 @@ description:
   pt: Ferramenta de desenho para apps React, apoiada no FabricJS.
   en: Drawing tool for React apps, backed by FabricJS.
 added: 2026-11-17
-last_checked: 2026-11-17
+last_checked: 2026-11-30
 status: active
 notes: "Scout, aprovado em lote pelo Matheus (ADR 0014). Fonte:
   brillout/awesome-react-components. Lida:

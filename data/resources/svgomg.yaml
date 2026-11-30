@@ -12,7 +12,7 @@ description:
   pt: Interface gráfica do SVGO para minificar SVGs no navegador.
   en: SVGO's missing GUI for minifying SVGs in the browser.
 added: 2026-11-17
-last_checked: 2026-11-17
+last_checked: 2026-11-30
 status: active
 notes: "Scout, aprovado em lote pelo Matheus (ADR 0014). Fonte:
   bradtraversy/design-resources-for-developers, davidsonfellipe/awesome-wpo.

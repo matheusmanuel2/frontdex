@@ -13,7 +13,7 @@ description:
   pt: Framework CSS responsivo com apenas 395 bytes.
   en: Responsive CSS framework that weighs only 395 bytes.
 added: 2026-11-17
-last_checked: 2026-11-17
+last_checked: 2026-11-30
 status: active
 notes: "Scout, aprovado em lote pelo Matheus (ADR 0014). Fonte:
   bradtraversy/design-resources-for-developers. Lida:

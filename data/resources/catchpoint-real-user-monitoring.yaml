@@ -15,7 +15,7 @@ description:
   en: Real user monitoring for web and mobile apps, with session replay and
     performance by device and region.
 added: 2026-11-17
-last_checked: 2026-11-17
+last_checked: 2026-11-30
 status: active
 notes: "Scout, aprovado em lote pelo Matheus (ADR 0014). Fonte:
   davidsonfellipe/awesome-wpo. Lida:

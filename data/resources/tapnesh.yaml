@@ -14,7 +14,7 @@ description:
   pt: Script bash de linha de comando que otimiza várias imagens em paralelo.
   en: Command-line bash script that optimizes many images in parallel.
 added: 2026-11-17
-last_checked: 2026-11-17
+last_checked: 2026-11-30
 status: active
 notes: "Scout, aprovado em lote pelo Matheus (ADR 0014). Fonte:
   davidsonfellipe/awesome-wpo. Lida: https://github.com/JafarAkhondali/Tapnesh"

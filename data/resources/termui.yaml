@@ -14,7 +14,7 @@ description:
   en: "Registry of 100+ terminal UI components for React and Ink, added to your
     project through a CLI."
 added: 2026-11-12
-last_checked: 2026-11-12
+last_checked: 2026-11-30
 status: active
 notes: "113 componentes na data da verificação; instala com npx termui add
   <componente>."

@@ -13,7 +13,7 @@ description:
   pt: Plugin do Gulp que minifica arquivos HTML no build.
   en: Gulp plugin that minifies HTML files during the build.
 added: 2026-11-17
-last_checked: 2026-11-17
+last_checked: 2026-11-30
 status: active
 notes: "Scout, aprovado em lote pelo Matheus (ADR 0014). Fonte:
   davidsonfellipe/awesome-wpo. Lida: https://github.com/jonschlinkert"

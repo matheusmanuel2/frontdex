@@ -13,7 +13,7 @@ description:
   pt: Framework headless de editor de texto rico, você controla toda a interface.
   en: Headless rich text editor framework where you own the whole interface.
 added: 2026-11-17
-last_checked: 2026-11-17
+last_checked: 2026-11-30
 status: active
 notes: "Scout, aprovado em lote pelo Matheus (ADR 0014). Fonte:
   brillout/awesome-react-components. Lida: https://tiptap.dev"

@@ -13,7 +13,7 @@ description:
   pt: Gráficos com visual desenhado à mão no estilo das tirinhas xkcd.
   en: Hand-drawn style charts in the look of xkcd comics.
 added: 2026-11-17
-last_checked: 2026-11-17
+last_checked: 2026-11-30
 status: active
 notes: "Scout, aprovado em lote pelo Matheus (ADR 0014). Fonte:
   hal9ai/awesome-dataviz. Lida: https://timqian.com/chart.xkcd/"

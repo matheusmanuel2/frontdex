@@ -13,7 +13,7 @@ description:
   pt: Componente React que só renderiza os filhos quando entram na tela.
   en: React component that renders its children only when they enter the viewport.
 added: 2026-11-17
-last_checked: 2026-11-17
+last_checked: 2026-11-30
 status: active
 notes: "Scout, aprovado em lote pelo Matheus (ADR 0014). Fonte:
   brillout/awesome-react-components. Lida:

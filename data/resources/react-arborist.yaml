@@ -13,7 +13,7 @@ description:
   pt: Componente de tree view completo para React.
   en: Tree view component for React that covers the full feature set.
 added: 2026-11-17
-last_checked: 2026-11-17
+last_checked: 2026-11-30
 status: active
 notes: "Scout, aprovado em lote pelo Matheus (ADR 0014). Fonte:
   brillout/awesome-react-components. Lida:

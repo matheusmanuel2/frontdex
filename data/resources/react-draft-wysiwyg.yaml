@@ -14,7 +14,7 @@ description:
   pt: Editor WYSIWYG construído sobre React e Draft.js.
   en: WYSIWYG editor built on top of React and Draft.js.
 added: 2026-11-17
-last_checked: 2026-11-17
+last_checked: 2026-11-30
 status: active
 notes: "Scout, aprovado em lote pelo Matheus (ADR 0014). Fonte:
   brillout/awesome-react-components. Lida:

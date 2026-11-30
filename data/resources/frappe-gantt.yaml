@@ -13,7 +13,7 @@ description:
   pt: Gráfico de Gantt open source em JavaScript, para cronogramas.
   en: Open source Gantt chart in plain JavaScript, for timelines.
 added: 2026-11-17
-last_checked: 2026-11-17
+last_checked: 2026-11-30
 status: active
 notes: "Scout, aprovado em lote pelo Matheus (ADR 0014). Fonte:
   hal9ai/awesome-dataviz. Lida: https://frappe.io/gantt"

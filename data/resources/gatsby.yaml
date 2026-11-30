@@ -13,7 +13,7 @@ description:
   pt: Framework baseado em React para gerar sites com foco em performance.
   en: React-based framework for generating sites with a focus on performance.
 added: 2026-11-17
-last_checked: 2026-11-17
+last_checked: 2026-11-30
 status: active
 notes: "Scout, aprovado em lote pelo Matheus (ADR 0014). Fonte:
   brillout/awesome-react-components. Lida: https://www.gatsbyjs.com"

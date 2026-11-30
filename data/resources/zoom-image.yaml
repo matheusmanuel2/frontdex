@@ -14,7 +14,7 @@ description:
   pt: Zoom de imagens headless para a web, sem depender de framework.
   en: Headless, framework-agnostic library for zooming images on the web.
 added: 2026-11-17
-last_checked: 2026-11-17
+last_checked: 2026-11-30
 status: active
 notes: "Scout, aprovado em lote pelo Matheus (ADR 0014). Fonte:
   brillout/awesome-react-components. Lida:

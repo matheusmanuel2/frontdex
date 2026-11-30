@@ -13,7 +13,7 @@ description:
   pt: Tarefa do Grunt que comprime arquivos CSS.
   en: Grunt task that compresses CSS files in your build.
 added: 2026-11-17
-last_checked: 2026-11-17
+last_checked: 2026-11-30
 status: active
 notes: "Scout, aprovado em lote pelo Matheus (ADR 0014). Fonte:
   davidsonfellipe/awesome-wpo. Lida:

@@ -15,7 +15,7 @@ description:
   pt: Componentes acessíveis que você copia para o projeto e vira dono do código.
   en: Accessible components you copy into your project, so you own the code.
 added: 2026-11-17
-last_checked: 2026-11-17
+last_checked: 2026-11-30
 status: active
 notes: "Scout, aprovado em lote pelo Matheus (ADR 0014). Fonte:
   brillout/awesome-react-components. Lida: https://ui.shadcn.com"

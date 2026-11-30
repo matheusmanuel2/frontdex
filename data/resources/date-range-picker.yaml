@@ -13,7 +13,7 @@ description:
   pt: Calendário de intervalo de datas para React, sem dependências.
   en: Date range picker calendar for React with no dependencies.
 added: 2026-11-17
-last_checked: 2026-11-17
+last_checked: 2026-11-30
 status: active
 notes: "Scout, aprovado em lote pelo Matheus (ADR 0014). Fonte:
   brillout/awesome-react-components. Lida:

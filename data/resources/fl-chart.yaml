@@ -13,7 +13,7 @@ description:
   pt: "Gráficos para Flutter: linha, barra, pizza, dispersão, radar e candlestick."
   en: "Flutter charts: line, bar, pie, scatter, radar and candlestick."
 added: 2026-11-17
-last_checked: 2026-11-17
+last_checked: 2026-11-30
 status: active
 notes: "Scout, aprovado em lote pelo Matheus (ADR 0014). Fonte:
   hal9ai/awesome-dataviz. Lida: https://flchart.dev"

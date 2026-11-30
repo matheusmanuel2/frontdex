@@ -11,7 +11,7 @@ description:
   pt: Ensaios visuais que explicam ideias com dados e gráficos interativos.
   en: Visual essays that explain ideas through data and interactive graphics.
 added: 2026-11-17
-last_checked: 2026-11-17
+last_checked: 2026-11-30
 status: active
 notes: "Scout, aprovado em lote pelo Matheus (ADR 0014). Fonte:
   hal9ai/awesome-dataviz. Lida: https://pudding.cool/"

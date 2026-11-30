@@ -11,7 +11,7 @@ description:
   pt: Gera formas orgânicas em SVG ajustando complexidade, contraste e cor.
   en: Generates organic SVG blobs by tweaking complexity, contrast and color.
 added: 2026-11-17
-last_checked: 2026-11-17
+last_checked: 2026-11-30
 status: active
 notes: "Scout, aprovado em lote pelo Matheus (ADR 0014). Fonte:
   bradtraversy/design-resources-for-developers, goabstract/Awesome-Design-Tools.

@@ -13,7 +13,7 @@ description:
   pt: Formata datas como "há 3 horas" em um componente React.
   en: Formats dates like "3 hours ago" in a React component.
 added: 2026-11-17
-last_checked: 2026-11-17
+last_checked: 2026-11-30
 status: active
 notes: "Scout, aprovado em lote pelo Matheus (ADR 0014). Fonte:
   brillout/awesome-react-components. Lida: https://git.hust.cc/timeago-react"

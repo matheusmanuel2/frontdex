@@ -13,7 +13,7 @@ description:
     design.
   en: Fast, unstyled command menu for React, ready to take your own design.
 added: 2026-11-17
-last_checked: 2026-11-17
+last_checked: 2026-11-30
 status: active
 notes: "Scout, aprovado em lote pelo Matheus (ADR 0014). Fonte:
   brillout/awesome-react-components. Lida: https://cmdk.paco.me/. Redirecionava

@@ -13,7 +13,7 @@ description:
   pt: Plugin do Gulp que minifica imagens PNG, JPEG, GIF e SVG.
   en: Gulp plugin that minifies PNG, JPEG, GIF and SVG images.
 added: 2026-11-17
-last_checked: 2026-11-17
+last_checked: 2026-11-30
 status: active
 notes: "Scout, aprovado em lote pelo Matheus (ADR 0014). Fonte:
   davidsonfellipe/awesome-wpo. Lida:

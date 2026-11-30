@@ -13,7 +13,7 @@ description:
   pt: Biblioteca JavaScript para 3D no navegador.
   en: JavaScript library for 3D in the browser.
 added: 2026-11-17
-last_checked: 2026-11-17
+last_checked: 2026-11-30
 status: active
 notes: "Scout, aprovado em lote pelo Matheus (ADR 0014). Fonte:
   bradtraversy/design-resources-for-developers. Lida: https://threejs.org/"

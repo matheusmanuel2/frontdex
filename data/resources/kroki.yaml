@@ -13,7 +13,7 @@ description:
   pt: API que cria diagramas a partir de descrições em texto.
   en: API that creates diagrams from textual descriptions.
 added: 2026-11-17
-last_checked: 2026-11-17
+last_checked: 2026-11-30
 status: active
 notes: "Scout, aprovado em lote pelo Matheus (ADR 0014). Fonte:
   hal9ai/awesome-dataviz. Lida: https://kroki.io"

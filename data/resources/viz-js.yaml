@@ -13,7 +13,7 @@ description:
   pt: Graphviz rodando no navegador, para renderizar grafos em DOT.
   en: Graphviz running in the browser, to render DOT graphs.
 added: 2026-11-17
-last_checked: 2026-11-17
+last_checked: 2026-11-30
 status: active
 notes: "Scout, aprovado em lote pelo Matheus (ADR 0014). Fonte:
   hal9ai/awesome-dataviz. Lida: https://viz-js.com/"

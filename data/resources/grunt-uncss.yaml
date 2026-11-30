@@ -13,7 +13,7 @@ description:
   pt: Tarefa do Grunt que remove CSS não usado do seu projeto.
   en: Grunt task that removes unused CSS from your project.
 added: 2026-11-17
-last_checked: 2026-11-17
+last_checked: 2026-11-30
 status: active
 notes: "Scout, aprovado em lote pelo Matheus (ADR 0014). Fonte:
   davidsonfellipe/awesome-wpo. Lida: https://github.com/uncss/grunt-uncss"

@@ -15,7 +15,7 @@ description:
     site.
   en: Portable, extensible cmd+k interface to add a command palette to your site.
 added: 2026-11-17
-last_checked: 2026-11-17
+last_checked: 2026-11-30
 status: active
 notes: "Scout, aprovado em lote pelo Matheus (ADR 0014). Fonte:
   brillout/awesome-react-components. Lida: https://kbar.vercel.app"

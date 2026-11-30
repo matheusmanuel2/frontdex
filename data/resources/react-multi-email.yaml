@@ -13,7 +13,7 @@ description:
   pt: Campo React que formata vários e-mails enquanto você digita.
   en: React field that formats multiple emails as you type.
 added: 2026-11-17
-last_checked: 2026-11-17
+last_checked: 2026-11-30
 status: active
 notes: "Scout, aprovado em lote pelo Matheus (ADR 0014). Fonte:
   brillout/awesome-react-components. Lida:

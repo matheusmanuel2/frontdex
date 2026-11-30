@@ -13,7 +13,7 @@ description:
     navegador.
   en: Creates favicons from Font Awesome icons with a live preview in the browser.
 added: 2026-11-17
-last_checked: 2026-11-17
+last_checked: 2026-11-30
 status: active
 notes: "Scout, aprovado em lote pelo Matheus (ADR 0014). Fonte:
   bradtraversy/design-resources-for-developers, swyxio/spark-joy. Lida:

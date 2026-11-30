@@ -13,7 +13,7 @@ description:
   pt: Componente de stepper numérico para React.
   en: Numeric stepper component for React for picking numbers.
 added: 2026-11-17
-last_checked: 2026-11-17
+last_checked: 2026-11-30
 status: active
 notes: "Scout, aprovado em lote pelo Matheus (ADR 0014). Fonte:
   brillout/awesome-react-components. Lida: https://numeric-stepper.netlify.app"

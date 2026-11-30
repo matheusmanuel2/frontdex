@@ -15,7 +15,7 @@ description:
     e arrastar e soltar.
   en: Unopinionated, accessible tree component with multi-select and drag and drop.
 added: 2026-11-17
-last_checked: 2026-11-17
+last_checked: 2026-11-30
 status: active
 notes: "Scout, aprovado em lote pelo Matheus (ADR 0014). Fonte:
   brillout/awesome-react-components. Lida: https://rct.lukasbach.com"

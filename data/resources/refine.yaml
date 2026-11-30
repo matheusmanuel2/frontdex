@@ -15,7 +15,7 @@ description:
     apps B2B.
   en: React framework for internal tools, admin panels, dashboards and B2B apps.
 added: 2026-11-17
-last_checked: 2026-11-17
+last_checked: 2026-11-30
 status: active
 notes: "Scout, aprovado em lote pelo Matheus (ADR 0014). Fonte:
   brillout/awesome-react-components. Lida: https://refine.dev"

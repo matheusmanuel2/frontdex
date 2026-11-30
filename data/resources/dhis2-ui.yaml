@@ -15,7 +15,7 @@ description:
   en: Principles, patterns and a reusable component library for building apps on
     the DHIS2 platform.
 added: 2026-11-17
-last_checked: 2026-11-17
+last_checked: 2026-11-30
 status: active
 notes: "Scout, aprovado em lote pelo Matheus (ADR 0014). Fonte:
   alexpate/awesome-design-systems. Lida:

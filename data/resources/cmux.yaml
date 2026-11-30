@@ -13,7 +13,7 @@ description:
   en: "Native macOS terminal built on Ghostty, with vertical tabs and alerts when
     a coding agent needs you."
 added: 2026-11-12
-last_checked: 2026-11-12
+last_checked: 2026-11-30
 status: active
 notes: "Grátis e open source (GPL); cmux Pro é opcional e pago. Confirmar versão
   exata da GPL."

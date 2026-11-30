@@ -13,7 +13,7 @@ description:
   pt: CSS para preparar páginas HTML para impressão em papel.
   en: CSS for preparing HTML pages for printing on paper.
 added: 2026-11-17
-last_checked: 2026-11-17
+last_checked: 2026-11-30
 status: active
 notes: "Scout, aprovado em lote pelo Matheus (ADR 0014). Fonte:
   bradtraversy/design-resources-for-developers. Lida:

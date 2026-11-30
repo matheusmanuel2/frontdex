@@ -12,7 +12,7 @@ description:
   pt: Desenha grafos grandes no navegador com WebGL, construída sobre a graphology.
   en: Draws large graphs in the browser with WebGL, built on graphology.
 added: 2026-11-17
-last_checked: 2026-11-17
+last_checked: 2026-11-30
 status: active
 notes: "Scout, aprovado em lote pelo Matheus (ADR 0014). Fonte:
   hal9ai/awesome-dataviz. Lida: https://sigmajs.org/"

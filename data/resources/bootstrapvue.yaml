@@ -13,7 +13,7 @@ description:
   pt: Integra os componentes do Bootstrap v4 em projetos Vue.js.
   en: Brings Bootstrap v4 components into Vue.js projects.
 added: 2026-11-17
-last_checked: 2026-11-17
+last_checked: 2026-11-30
 status: active
 notes: "Scout, aprovado em lote pelo Matheus (ADR 0014). Fonte:
   bradtraversy/design-resources-for-developers. Lida:

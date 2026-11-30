@@ -12,7 +12,7 @@ description:
   pt: Ferramenta gratuita de screenshot pensada para produtividade.
   en: Free screenshot tool built for productivity.
 added: 2026-11-17
-last_checked: 2026-11-17
+last_checked: 2026-11-30
 status: active
 notes: "Scout, aprovado em lote pelo Matheus (ADR 0014). Fonte:
   goabstract/Awesome-Design-Tools. Lida: https://getgreenshot.org/"

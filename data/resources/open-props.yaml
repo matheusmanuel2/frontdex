@@ -15,7 +15,7 @@ description:
   en: Ready-made CSS custom properties for consistent design tokens, via CDN or
     NPM, as CSS or JS.
 added: 2026-11-17
-last_checked: 2026-11-17
+last_checked: 2026-11-30
 status: active
 notes: "Scout, aprovado em lote pelo Matheus (ADR 0014). Fonte:
   troxler/awesome-css-frameworks. Lida: https://open-props.style"

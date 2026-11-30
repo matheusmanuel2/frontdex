@@ -13,7 +13,7 @@ description:
   pt: Biblioteca de gráficos em JavaScript para jQuery.
   en: JavaScript charting library built as a jQuery plugin.
 added: 2026-11-17
-last_checked: 2026-11-17
+last_checked: 2026-11-30
 status: active
 notes: "Scout, aprovado em lote pelo Matheus (ADR 0014). Fonte:
   hal9ai/awesome-dataviz. Lida: https://github.com/flot/flot"

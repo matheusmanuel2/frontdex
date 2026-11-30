@@ -15,7 +15,7 @@ description:
     servidor e no cliente.
   en: Webpack loader for CSS in universal apps rendered on both server and client.
 added: 2026-11-17
-last_checked: 2026-11-17
+last_checked: 2026-11-30
 status: active
 notes: "Scout, aprovado em lote pelo Matheus (ADR 0014). Fonte:
   brillout/awesome-react-components. Lida: https://reactstarter.com"

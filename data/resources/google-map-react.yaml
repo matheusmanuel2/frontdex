@@ -13,7 +13,7 @@ description:
   pt: Mapas do Google em React que permitem renderizar componentes como marcadores.
   en: Google Maps for React that lets you render components as markers.
 added: 2026-11-17
-last_checked: 2026-11-17
+last_checked: 2026-11-30
 status: active
 notes: "Scout, aprovado em lote pelo Matheus (ADR 0014). Fonte:
   brillout/awesome-react-components. Lida:

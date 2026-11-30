@@ -11,7 +11,7 @@ description:
   pt: Gera uma paleta de tons selecionáveis a partir de qualquer cor CSS válida.
   en: Generates a selectable palette of shades from any valid CSS color.
 added: 2026-11-17
-last_checked: 2026-11-17
+last_checked: 2026-11-30
 status: active
 notes: "Scout, aprovado em lote pelo Matheus (ADR 0014). Fonte:
   bradtraversy/design-resources-for-developers. Lida:

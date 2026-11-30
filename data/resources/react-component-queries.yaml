@@ -13,7 +13,7 @@ description:
   pt: Passa props aos componentes React conforme a largura ou altura deles.
   en: Provides props to React components based on their width or height.
 added: 2026-11-17
-last_checked: 2026-11-17
+last_checked: 2026-11-30
 status: active
 notes: "Scout, aprovado em lote pelo Matheus (ADR 0014). Fonte:
   brillout/awesome-react-components. Lida:

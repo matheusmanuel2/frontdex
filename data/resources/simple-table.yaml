@@ -14,7 +14,7 @@ description:
   pt: Grid e tabela de dados leve para apps web em React.
   en: Lightweight data grid and table for React web apps.
 added: 2026-11-17
-last_checked: 2026-11-17
+last_checked: 2026-11-30
 status: active
 notes: "Scout, aprovado em lote pelo Matheus (ADR 0014). Fonte:
   brillout/awesome-react-components. Lida: https://www.simple-table.com/"

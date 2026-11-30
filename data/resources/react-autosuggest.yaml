@@ -14,7 +14,7 @@ description:
   pt: Componente de autosuggest para React que segue o WAI-ARIA.
   en: WAI-ARIA compliant autosuggest component for React.
 added: 2026-11-17
-last_checked: 2026-11-17
+last_checked: 2026-11-30
 status: active
 notes: "Scout, aprovado em lote pelo Matheus (ADR 0014). Fonte:
   brillout/awesome-react-components. Lida:

@@ -15,7 +15,7 @@ description:
   en: Plugs Backbone models and collections into React components, in the browser
     and on the server.
 added: 2026-11-17
-last_checked: 2026-11-17
+last_checked: 2026-11-30
 status: active
 notes: "Scout, aprovado em lote pelo Matheus (ADR 0014). Fonte:
   brillout/awesome-react-components. Lida:

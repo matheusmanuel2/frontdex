@@ -14,7 +14,7 @@ description:
   pt: Framework de análise visual feito para agentes de IA, do time do AntV.
   en: AI-native visual analytics framework built for agents, from the AntV team.
 added: 2026-11-17
-last_checked: 2026-11-17
+last_checked: 2026-11-30
 status: active
 notes: "Scout, aprovado em lote pelo Matheus (ADR 0014). Fonte:
   hal9ai/awesome-dataviz. Lida: https://ava.antv.vision"

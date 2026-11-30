@@ -13,7 +13,7 @@ description:
   pt: Analisa os bundles gerados pelo Lasso.js para mostrar o que pesa em cada um.
   en: Analyzes bundles built by Lasso.js to show what takes up space in each.
 added: 2026-11-17
-last_checked: 2026-11-17
+last_checked: 2026-11-30
 status: active
 notes: "Scout, aprovado em lote pelo Matheus (ADR 0014). Fonte:
   davidsonfellipe/awesome-wpo. Lida: https://pajaydev.github.io/lasso-analyzer/"

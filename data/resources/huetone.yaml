@@ -16,7 +16,7 @@ description:
   en: Builds accessible color systems by tuning contrast in CIELAB, with
     design-token output.
 added: 2026-11-17
-last_checked: 2026-11-17
+last_checked: 2026-11-30
 status: active
 notes: "Scout, aprovado em lote pelo Matheus (ADR 0014). Fonte:
   bradtraversy/design-resources-for-developers. Lida: https://huetone.ardov.me"

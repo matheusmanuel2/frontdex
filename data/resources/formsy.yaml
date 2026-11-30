@@ -13,7 +13,7 @@ description:
   pt: Construtor e validador de campos de formulário para React.
   en: Form input builder and validator for React.
 added: 2026-11-17
-last_checked: 2026-11-17
+last_checked: 2026-11-30
 status: active
 notes: "Scout, aprovado em lote pelo Matheus (ADR 0014). Fonte:
   brillout/awesome-react-components. Lida:

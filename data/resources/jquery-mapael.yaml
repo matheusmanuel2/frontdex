@@ -13,7 +13,7 @@ description:
   pt: Plugin jQuery sobre raphael.js para exibir mapas vetoriais dinâmicos.
   en: jQuery plugin built on raphael.js for displaying dynamic vector maps.
 added: 2026-11-17
-last_checked: 2026-11-17
+last_checked: 2026-11-30
 status: active
 notes: "Scout, aprovado em lote pelo Matheus (ADR 0014). Fonte:
   hal9ai/awesome-dataviz. Lida: https://www.vincentbroute.fr/mapael/"

@@ -17,7 +17,7 @@ description:
   en: Parallax tilt-on-hover effect for React components, with zero dependencies
     and 2.9 kB.
 added: 2026-11-17
-last_checked: 2026-11-17
+last_checked: 2026-11-30
 status: active
 notes: "Scout, aprovado em lote pelo Matheus (ADR 0014). Fonte:
   brillout/awesome-react-components. Lida:

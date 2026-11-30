@@ -15,7 +15,7 @@ description:
   pt: Pequena biblioteca JS para animações de gradiente fluidas e interativas.
   en: Small JS library for fluid, interactive gradient animations.
 added: 2026-11-17
-last_checked: 2026-11-17
+last_checked: 2026-11-30
 status: active
 notes: "Scout, aprovado em lote pelo Matheus (ADR 0014). Fonte:
   Siddharth11/Colorful. Lida: https://sarcadass.github.io/granim.js/"

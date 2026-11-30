@@ -13,7 +13,7 @@ description:
   pt: Color picker com cerca de 3,1 KB para apps React e Preact.
   en: Color picker component at about 3.1 KB for React and Preact apps.
 added: 2026-11-17
-last_checked: 2026-11-17
+last_checked: 2026-11-30
 status: active
 notes: "Scout, aprovado em lote pelo Matheus (ADR 0014). Fonte:
   brillout/awesome-react-components. Lida:

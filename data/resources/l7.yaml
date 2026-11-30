@@ -13,7 +13,7 @@ description:
   pt: Motor de visualização de dados geoespaciais em larga escala com WebGL.
   en: Large-scale WebGL geospatial data visualization engine.
 added: 2026-11-17
-last_checked: 2026-11-17
+last_checked: 2026-11-30
 status: active
 notes: "Scout, aprovado em lote pelo Matheus (ADR 0014). Fonte:
   hal9ai/awesome-dataviz. Lida: https://l7.antv.antgroup.com"

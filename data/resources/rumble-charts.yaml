@@ -13,7 +13,7 @@ description:
   pt: Componentes React combináveis para montar gráficos em SVG com D3.
   en: Composable React components for building SVG charts with D3.
 added: 2026-11-17
-last_checked: 2026-11-17
+last_checked: 2026-11-30
 status: active
 notes: "Scout, aprovado em lote pelo Matheus (ADR 0014). Fonte:
   brillout/awesome-react-components. Lida: https://rumble-charts.github.io"

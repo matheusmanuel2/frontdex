@@ -14,7 +14,7 @@ description:
   en: Organizes your icon sets and searches 100,000+ open-source icons offline,
     exporting to SVG, PNG, React, Vue or Svelte.
 added: 2026-11-17
-last_checked: 2026-11-17
+last_checked: 2026-11-30
 status: active
 notes: "Scout, aprovado em lote pelo Matheus (ADR 0014). Fonte:
   goabstract/Awesome-Design-Tools. Lida: https://iconset.io/"

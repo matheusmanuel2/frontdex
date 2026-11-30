@@ -13,7 +13,7 @@ description:
   pt: Componente React que gera a paginação de listas e tabelas.
   en: React component that renders pagination for lists and tables.
 added: 2026-11-17
-last_checked: 2026-11-17
+last_checked: 2026-11-30
 status: active
 notes: "Scout, aprovado em lote pelo Matheus (ADR 0014). Fonte:
   brillout/awesome-react-components. Lida:

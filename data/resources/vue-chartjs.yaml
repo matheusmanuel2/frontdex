@@ -13,7 +13,7 @@ description:
   pt: Wrapper que traz os gráficos do Chart.js para componentes Vue.
   en: Wrapper that brings Chart.js charts into Vue components.
 added: 2026-11-17
-last_checked: 2026-11-17
+last_checked: 2026-11-30
 status: active
 notes: "Scout, aprovado em lote pelo Matheus (ADR 0014). Fonte:
   hal9ai/awesome-dataviz. Lida: https://vue-chartjs.org"

@@ -13,7 +13,7 @@ description:
   pt: Wrapper leve para tratar eventos de teclado em componentes React.
   en: Lightweight wrapper for handling keydown events in React components.
 added: 2026-11-17
-last_checked: 2026-11-17
+last_checked: 2026-11-30
 status: active
 notes: "Scout, aprovado em lote pelo Matheus (ADR 0014). Fonte:
   brillout/awesome-react-components. Lida:

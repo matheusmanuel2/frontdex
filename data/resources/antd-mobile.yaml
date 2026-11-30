@@ -14,7 +14,7 @@ description:
   pt: Blocos de UI essenciais para apps web mobile, do ecossistema Ant Design.
   en: Essential UI blocks for mobile web apps, from the Ant Design ecosystem.
 added: 2026-11-17
-last_checked: 2026-11-17
+last_checked: 2026-11-30
 status: active
 notes: "Scout, aprovado em lote pelo Matheus (ADR 0014). Fonte:
   brillout/awesome-react-components. Lida: https://mobile.ant.design"

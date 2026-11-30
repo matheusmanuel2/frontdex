@@ -13,7 +13,7 @@ description:
   pt: Plugin Grunt que roda o phantomas para medir a performance do front-end.
   en: Grunt plugin wrapping phantomas to measure frontend performance.
 added: 2026-11-17
-last_checked: 2026-11-17
+last_checked: 2026-11-30
 status: active
 notes: "Scout, aprovado em lote pelo Matheus (ADR 0014). Fonte:
   davidsonfellipe/awesome-wpo. Lida:

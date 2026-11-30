@@ -15,7 +15,7 @@ description:
     antigo.
   en: CSS library for building text-based user interfaces.
 added: 2026-11-17
-last_checked: 2026-11-17
+last_checked: 2026-11-30
 status: active
 notes: "Scout, aprovado em lote pelo Matheus (ADR 0014). Fonte:
   troxler/awesome-css-frameworks, swyxio/spark-joy. Lida:

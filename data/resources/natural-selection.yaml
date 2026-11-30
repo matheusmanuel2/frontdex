@@ -13,7 +13,7 @@ description:
   pt: Kit inicial de CSS com uma coleção de seletores de boas práticas.
   en: CSS starter kit with a collection of best-practice selectors.
 added: 2026-11-17
-last_checked: 2026-11-17
+last_checked: 2026-11-30
 status: active
 notes: "Scout, aprovado em lote pelo Matheus (ADR 0014). Fonte:
   troxler/awesome-css-frameworks. Lida: https://frontaid.ch/web/css/"

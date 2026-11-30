@@ -13,7 +13,7 @@ description:
   pt: Monte diagramas de fluxo do tipo Sankey direto no navegador.
   en: Build Sankey flow diagrams right in the browser.
 added: 2026-11-17
-last_checked: 2026-11-17
+last_checked: 2026-11-30
 status: active
 notes: "Scout, aprovado em lote pelo Matheus (ADR 0014). Fonte:
   hal9ai/awesome-dataviz. Lida: https://github.com/nowthis/sankeymatic"

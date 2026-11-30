@@ -14,7 +14,7 @@ description:
     WebGL.
   en: Open-source charting library behind Plotly and Dash, built on d3 and WebGL.
 added: 2026-11-17
-last_checked: 2026-11-17
+last_checked: 2026-11-30
 status: active
 notes: "Scout, aprovado em lote pelo Matheus (ADR 0014). Fonte:
   hal9ai/awesome-dataviz. Lida: https://plotly.com/javascript/"

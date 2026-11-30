@@ -13,7 +13,7 @@ description:
   pt: Divide texto, grids e imagens em partes para você animar.
   en: Splits text, grids and images into parts you can animate.
 added: 2026-11-17
-last_checked: 2026-11-17
+last_checked: 2026-11-30
 status: active
 notes: "Scout, aprovado em lote pelo Matheus (ADR 0014). Fonte:
   bradtraversy/design-resources-for-developers. Lida: https://splitting.js.org/"

@@ -14,7 +14,7 @@ description:
   en: "Self-hosted analytics dashboards written in SQL on top of DuckDB, also
     usable as embedded analytics."
 added: 2026-11-12
-last_checked: 2026-11-12
+last_checked: 2026-11-30
 status: active
 notes: "Curadoria: confirmar se entra no índice front-end (é mais BI/dados).
   Repo como URL até haver site oficial."

@@ -13,7 +13,7 @@ description:
   pt: Componentes React para inserir ou exibir de 0 a N estrelas, com 5 por padrão.
   en: React components for entering or displaying 0 to N stars, 5 by default.
 added: 2026-11-17
-last_checked: 2026-11-17
+last_checked: 2026-11-30
 status: active
 notes: "Scout, aprovado em lote pelo Matheus (ADR 0014). Fonte:
   brillout/awesome-react-components. Lida:

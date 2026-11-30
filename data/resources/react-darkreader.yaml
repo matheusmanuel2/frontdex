@@ -13,7 +13,7 @@ description:
   pt: Hook React que adiciona modo escuro ao seu site usando o Dark Reader.
   en: React hook that adds dark mode to your site using Dark Reader.
 added: 2026-11-17
-last_checked: 2026-11-17
+last_checked: 2026-11-30
 status: active
 notes: "Scout, aprovado em lote pelo Matheus (ADR 0014). Fonte:
   brillout/awesome-react-components. Lida:

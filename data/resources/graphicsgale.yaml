@@ -11,7 +11,7 @@ description:
   pt: Editor de gráficos animados feito para sprites e pixel art.
   en: Animated graphics editor built for sprites and pixel art.
 added: 2026-11-17
-last_checked: 2026-11-17
+last_checked: 2026-11-30
 status: active
 notes: "Scout, aprovado em lote pelo Matheus (ADR 0014). Fonte:
   goabstract/Awesome-Design-Tools. Lida: https://graphicsgale.com/us/"

@@ -13,7 +13,7 @@ description:
   en: Store to buy and download desktop fonts and @font-face webfonts, from
     classics to new releases.
 added: 2026-11-17
-last_checked: 2026-11-17
+last_checked: 2026-11-30
 status: active
 notes: "Scout, aprovado em lote pelo Matheus (ADR 0014). Fonte:
   gztchan/awesome-design. Lida: https://www.myfonts.com/"

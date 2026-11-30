@@ -11,7 +11,7 @@ description:
   pt: Editor no navegador para modelar formas 3D feitas só com CSS.
   en: Browser-based editor for modelling 3D shapes built entirely in CSS.
 added: 2026-11-17
-last_checked: 2026-11-17
+last_checked: 2026-11-30
 status: active
 notes: "Scout, aprovado em lote pelo Matheus (ADR 0014). Fonte:
   gztchan/awesome-design. Lida: https://tridiv.com/"

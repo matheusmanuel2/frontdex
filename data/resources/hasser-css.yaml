@@ -15,7 +15,7 @@ description:
   en: Lightweight CSS framework inspired by Skeleton CSS, for starting layouts
     with little weight.
 added: 2026-11-17
-last_checked: 2026-11-17
+last_checked: 2026-11-30
 status: active
 notes: "Scout, aprovado em lote pelo Matheus (ADR 0014). Fonte:
   awesome-css-group/awesome-css. Lida: https://github.com/HeavenMercy/HasserCSS"

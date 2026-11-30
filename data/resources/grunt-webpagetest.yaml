@@ -13,7 +13,7 @@ description:
   pt: Plugin Grunt que mede a página com o WebPageTest.
   en: Grunt plugin that measures pages with WebPageTest.
 added: 2026-11-17
-last_checked: 2026-11-17
+last_checked: 2026-11-30
 status: active
 notes: "Scout, aprovado em lote pelo Matheus (ADR 0014). Fonte:
   davidsonfellipe/awesome-wpo. Lida: https://github.com/sideroad/grunt-wpt"

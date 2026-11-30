@@ -14,7 +14,7 @@ description:
   pt: Plugin Gulp que gera sprites SVG ou compila os ícones em <symbol>.
   en: Gulp plugin that builds SVG sprites or compiles icons into <symbol>s.
 added: 2026-11-17
-last_checked: 2026-11-17
+last_checked: 2026-11-30
 status: active
 notes: "Scout, aprovado em lote pelo Matheus (ADR 0014). Fonte:
   davidsonfellipe/awesome-wpo. Lida:

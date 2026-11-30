@@ -13,7 +13,7 @@ description:
   pt: Componentes responsivos e leves para Vue.js baseados no framework Bulma.
   en: Lightweight, responsive Vue.js components based on the Bulma framework.
 added: 2026-11-17
-last_checked: 2026-11-17
+last_checked: 2026-11-30
 status: active
 notes: "Scout, aprovado em lote pelo Matheus (ADR 0014). Fonte:
   bradtraversy/design-resources-for-developers. Lida: https://buefy.org/"

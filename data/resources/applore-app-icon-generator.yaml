@@ -15,7 +15,7 @@ description:
   en: "Turns one 1024 px image into every size: Xcode AppIcon set, Android
     adaptive icons, favicon and PWA icons."
 added: 2026-11-17
-last_checked: 2026-11-17
+last_checked: 2026-11-30
 status: active
 notes: "Scout, aprovado em lote pelo Matheus (ADR 0014). Fonte:
   bradtraversy/design-resources-for-developers. Lida:

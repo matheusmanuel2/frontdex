@@ -13,7 +13,7 @@ description:
   pt: Internacionalização para React sobre o ecossistema i18next.
   en: Internationalization for React built on the i18next ecosystem.
 added: 2026-11-17
-last_checked: 2026-11-17
+last_checked: 2026-11-30
 status: active
 notes: "Scout, aprovado em lote pelo Matheus (ADR 0014). Fonte:
   brillout/awesome-react-components. Lida: https://react.i18next.com"

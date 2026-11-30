@@ -13,7 +13,7 @@ description:
   pt: Framework totalmente customizável para editores de texto rico, ainda em beta.
   en: Fully customizable framework for building rich text editors, still in beta.
 added: 2026-11-17
-last_checked: 2026-11-17
+last_checked: 2026-11-30
 status: active
 notes: "Scout, aprovado em lote pelo Matheus (ADR 0014). Fonte:
   brillout/awesome-react-components. Lida:

@@ -14,7 +14,7 @@ description:
   pt: Componente de abas acessível para React, simples de montar e de estilizar.
   en: Accessible tab component for React, simple to set up and style.
 added: 2026-11-17
-last_checked: 2026-11-17
+last_checked: 2026-11-30
 status: active
 notes: "Scout, aprovado em lote pelo Matheus (ADR 0014). Fonte:
   brillout/awesome-react-components. Lida:
