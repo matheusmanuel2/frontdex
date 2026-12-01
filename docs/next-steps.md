@@ -39,5 +39,5 @@ O backlog completo está em `TASKS.md` (marcos M0 a M9). Para o Claude Code cons
 - [ ] Chegar aos 30–50 recursos escritos por ti (exemplos de voz).
 - [ ] Confirmar a licença do fundo do hero na página de copyright da Watermelon.
 - [ ] Clearance do nome e domínio.
-- [ ] Contas: Vercel e Umami Cloud.
+- [ ] Contas: Netlify e Umami Cloud.
 - [ ] Logo final em SVG.

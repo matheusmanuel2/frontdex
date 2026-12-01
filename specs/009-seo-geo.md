@@ -54,15 +54,15 @@ Objetivo: o Google entende, indexa e posiciona a FrontDex; os assistentes de IA 
 
 - `robots.txt` permite: busca (Googlebot, Bingbot, Applebot, DuckDuckBot), assistentes e busca de IA (OAI-SearchBot, ChatGPT-User, Claude-SearchBot, Claude-User, PerplexityBot, Perplexity-User) e, por defeito, treino (GPTBot, ClaudeBot, Google-Extended, Applebot-Extended, CCBot). O bloco de treino está comentado em `app/robots.ts` para ser trocado por `disallow`.
 - Referências dos user-agents: OpenAI (platform.openai.com/docs/bots), Anthropic (support.anthropic.com, "Does Anthropic crawl data from the web"), Perplexity (docs.perplexity.ai/guides/bots), Google (developers.google.com/search/docs/crawling-indexing/overview-google-crawlers), Apple (support.apple.com/119829), Common Crawl (commoncrawl.org/ccbot).
-- CDN/WAF: a FrontDex está na Vercel (sem Cloudflare). Confirmar em Vercel → Firewall que nenhuma regra de "Bot Protection"/"AI Bots" está a bloquear ou a desafiar estes user-agents.
+- CDN/WAF: a FrontDex está na Netlify, com DNS na Cloudflare. Confirmar que nenhuma regra de proteção contra bots ou crawlers de IA, na Netlify ou na Cloudflare, está a bloquear ou a desafiar estes user-agents.
 - `/llms.txt` (resumo, áreas, categorias com recursos, links para os dados) e `/llms-full.txt` (índice completo em Markdown: nome, URL, página FrontDex, factos, datas, tags, descrição, why). Gerados no build. Proposta de padrão, não fator de ranking.
 - `/api/resources.json`: dados abertos (CC BY 4.0) com todos os recursos publicados, ligado no llms.txt, no rodapé e no README.
 - Conteúdo fácil de citar: um `<h1>` por página, `<article>` no recurso, `<nav>` nos breadcrumbs, `<time datetime>` nas datas, factos em texto e sempre o nome "FrontDex".
 
 ## 7. Indexação e monitorização
 
-- Verificação: `GOOGLE_SITE_VERIFICATION` e `BING_SITE_VERIFICATION` (variáveis da Vercel) viram `<meta>` em todas as páginas.
-- IndexNow: chave em `INDEXNOW_KEY` (Vercel e secret do GitHub), servida em `/indexnow.txt`. O workflow `indexnow.yml` corre depois de cada deploy de Production com sucesso e envia as páginas afetadas pelos YAML mudados.
+- Verificação: `GOOGLE_SITE_VERIFICATION` e `BING_SITE_VERIFICATION` (variáveis da Netlify) viram `<meta>` em todas as páginas.
+- IndexNow: chave em `INDEXNOW_KEY` (Netlify e secret do GitHub), servida em `/indexnow.txt`. O último passo do workflow `publish.yml` envia as páginas afetadas pelos YAML mudados desde a última publicação com sucesso. A primeira publicação não envia nada.
 - CI: `pnpm check:seo` depois do build falha se um recurso publicado não tiver descrição pt/en, se o why existir só num idioma, se algum JSON-LD for inválido, se uma página indexável não tiver exatamente um `<h1>`, canonical e hreflang, ou se o sitemap tiver URLs sem página ou com `noindex`.
 
 ## Critérios de aceitação

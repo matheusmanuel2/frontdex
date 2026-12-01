@@ -1,0 +1,6 @@
+[build]
+  command = "pnpm build"
+  publish = ".next"
+  # 0 salta o build, 1 continua. Um merge na main não publica: cada deploy de
+  # produção gasta créditos. A produção sai do workflow "Publicar" (publish.yml).
+  ignore = '[ "$CONTEXT" = "production" ]'

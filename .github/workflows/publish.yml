@@ -1,0 +1,56 @@
+name: Publicar
+
+# Publica a main na Netlify, só à mão: cada deploy de produção gasta créditos.
+# No fim, avisa o IndexNow das páginas mudadas desde a última publicação (spec 009 §7).
+on:
+  workflow_dispatch:
+
+permissions:
+  actions: read
+  contents: read
+
+concurrency:
+  group: publish-production
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - uses: pnpm/action-setup@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: .nvmrc
+          cache: pnpm
+
+      - run: pnpm install --frozen-lockfile
+
+      - name: Encontrar a última publicação
+        id: previous
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          sha=$(gh run list --workflow publish.yml --branch main --status success --limit 1 --json headSha --jq '.[0].headSha // ""')
+          echo "sha=$sha" >> "$GITHUB_OUTPUT"
+
+      # Sem --context, a CLI usa as variáveis de "dev" e o Umami não entra no build.
+      - name: Build e deploy de produção
+        env:
+          NETLIFY_AUTH_TOKEN: ${{ secrets.NETLIFY_AUTH_TOKEN }}
+          NETLIFY_SITE_ID: ${{ secrets.NETLIFY_SITE_ID }}
+        run: npx --yes netlify-cli@27.22.0 deploy --prod --context production --message "$GITHUB_SHA"
+
+      - name: Enviar URLs mudadas ao IndexNow
+        if: steps.previous.outputs.sha != ''
+        env:
+          INDEXNOW_KEY: ${{ secrets.INDEXNOW_KEY }}
+          SITE_URL: https://frontdex.dev
+          PREVIOUS_SHA: ${{ steps.previous.outputs.sha }}
+        run: pnpm exec tsx scripts/indexnow.ts "$PREVIOUS_SHA" "$GITHUB_SHA"

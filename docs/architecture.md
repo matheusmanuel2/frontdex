@@ -2,12 +2,12 @@
 
 Versão: 2026-11-12 · Documento vivo original: [Claude Doc "FrontDex — Arquitetura do projeto"](https://claude.ai/artifact/KvAnc1npXEiN4KpigzV3Gt)
 
-A FrontDex é um site Next.js gerado de forma estática a partir de ficheiros YAML no repositório. Não tem base de dados nem servidor de aplicação no MVP. Contribuir é abrir um PR (ou preencher um formulário que abre o PR); o merge publica o site.
+A FrontDex é um site Next.js gerado de forma estática a partir de ficheiros YAML no repositório. Não tem base de dados nem servidor de aplicação no MVP. Contribuir é abrir um PR (ou preencher um formulário que abre o PR); o Matheus publica vários merges de uma vez com o workflow "Publicar".
 
 ## Visão de sistema
 
 ```
-┌─ Repositório GitHub ─┐   merge   ┌─ Build (Vercel) ──────────┐  deploy  ┌─ Site (CDN) ─────────┐
+┌─ Repositório GitHub ─┐  Publicar ┌─ Build (Netlify) ─────────┐  deploy  ┌─ Site (CDN) ─────────┐
 │ data/*.yaml          │ ────────► │ 1. Loader (YAML + Zod)    │ ───────► │ HTML /pt/… e /en/…   │ ──► Visitante
 │ app/ + components/   │           │ 2. Next.js SSG (pt + en)  │          │ Busca no browser     │
 │ messages/            │           │ 3. Pagefind (por idioma)  │          │ sitemap, feed, OG    │
@@ -33,7 +33,7 @@ A FrontDex é um site Next.js gerado de forma estática a partir de ficheiros YA
 | Fontes | Geist + Geist Mono, títulos em peso 400 | `decisions/0005` |
 | Hero | Bloco hero-13 da Watermelon + fundo próprio | spec 003 |
 | Busca | Pagefind + ⌘K | spec 008 |
-| Hosting | Vercel (preview por PR); portável para Cloudflare Pages | `decisions/0006` |
+| Hosting | Netlify (preview por PR; produção publicada à mão) | `decisions/0016` |
 | Analytics | Umami Cloud | `decisions/0007` |
 | Testes | Vitest, Playwright + axe, Lighthouse CI | constitution |
 
@@ -90,6 +90,6 @@ frontdex/
 
 - [ ] Clearance do nome FrontDex, domínio e organização no GitHub.
 - [ ] Licenças: MIT (código) + CC BY 4.0 (dados) — proposto em `decisions/0008`.
-- [ ] Plano Vercel (Hobby é só não comercial).
+- [ ] Termos da Netlify para uso comercial no plano gratuito.
 - [ ] Plano Pro do transitions.dev ou set gratuito.
 - [ ] Confirmar na página de copyright da Watermelon que o fundo do hero está coberto pela MIT.

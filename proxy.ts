@@ -11,12 +11,11 @@ export function proxy(request: NextRequest) {
   const locale = detectLocale({
     cookie: request.cookies.get(LOCALE_COOKIE)?.value,
     acceptLanguage: request.headers.get('accept-language'),
-    country: request.headers.get('x-vercel-ip-country'),
   });
   const url = request.nextUrl.clone();
   url.pathname = `/${locale}`;
   const response = NextResponse.redirect(url, 307);
-  response.headers.set('Vary', 'Cookie, Accept-Language, X-Vercel-IP-Country');
+  response.headers.set('Vary', 'Cookie, Accept-Language');
   return response;
 }
 
