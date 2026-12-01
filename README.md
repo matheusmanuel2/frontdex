@@ -27,7 +27,7 @@ pnpm dev
 ## Publicação na Netlify
 
 - **Previews:** com o repositório ligado à Netlify, cada PR recebe um deploy preview.
-- **Produção:** um merge na `main` não publica (ver `ignore` em `netlify.toml`), porque cada deploy de produção gasta créditos. Para publicar, vá a **Actions → Publicar → Run workflow** e escolha a `main`.
+- **Produção:** um merge na `main` não publica (ver `ignore` em `netlify.toml`), para controlar o que vai para o ar e poupar minutos de build. Para publicar, vá a **Actions → Publicar → Run workflow** e escolha a `main`.
 - **Secrets do GitHub:** `NETLIFY_AUTH_TOKEN`, `NETLIFY_SITE_ID` e `INDEXNOW_KEY`.
 - **Variáveis da Netlify:** `UMAMI_WEBSITE_ID` (obrigatória em produção), `INDEXNOW_KEY`, `GOOGLE_SITE_VERIFICATION` e `BING_SITE_VERIFICATION`. Estes valores aparecem no site publicado. Não os marque como secretos na Netlify, para a deteção de segredos não bloquear o build.
 
