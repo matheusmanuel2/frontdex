@@ -61,7 +61,7 @@ frontdex/
 ├─ styles/tokens.css
 ├─ public/hero/ (poster + loop de vídeo do hero)
 ├─ data/                  # resources/, collections/, areas, categories, tags
-├─ scripts/               # validate, assign-ids, check-links, issue-to-yaml, check-anti-ai
+├─ scripts/               # validate, assign-ids, check-links, issue-to-yaml
 ├─ specs/ · decisions/ · docs/
 ├─ .github/               # ISSUE_TEMPLATE, PR template, CODEOWNERS, workflows
 ├─ .claude/agents/        # 5 agentes
