@@ -1,7 +1,6 @@
 /**
  * Regras de movimento (spec 004/006, T-304): durações, easings e @keyframes
- * só existem em styles/motion.css. Usado pelo teste de movimento e, no M8,
- * pelo pnpm check:anti-ai.
+ * só existem em styles/motion.css. Usado pelo teste de movimento.
  */
 export type MotionViolation = { file: string; line: number; rule: string; text: string };
 

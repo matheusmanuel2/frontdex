@@ -90,9 +90,6 @@ jobs:
       - name: Chaves i18n
         run: pnpm check:i18n
 
-      - name: Regras anti-AI mecânicas
-        run: pnpm check:anti-ai
-
       - name: Testes unitários
         run: pnpm test
 

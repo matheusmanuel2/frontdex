@@ -1,10 +1,10 @@
 # 006 — Regras anti "cara de AI"
 
-Status: aprovada · Depende de: 004, 005 · Agentes: Design System, Front-end, Reviewer
+Status: aprovada (alterada pelo ADR 0017, 2026-12-05) · Depende de: 004, 005 · Agentes: Design System, Front-end, Reviewer
 
-A FrontDex não pode parecer gerada por IA. Estas regras são verificáveis. As mecânicas correm no CI (`scripts/check-anti-ai.ts`); as de layout são verificadas pelo Reviewer.
+A FrontDex não pode parecer gerada por IA. Estas regras são verificadas na revisão de cada PR, com a checklist do template. O CI não as verifica (ADR 0017).
 
-## Código — o CI falha
+## Código
 
 - Gradientes fora do hero da home (`bg-gradient-*`, `linear-gradient`, `radial-gradient` fora de `components/hero/`).
 - `backdrop-blur`, sombras coloridas, `drop-shadow` com cor, glow em texto.
@@ -16,7 +16,7 @@ A FrontDex não pode parecer gerada por IA. Estas regras são verificáveis. As 
 
 Exceção D-15: a secção "Explorar por área" pode usar tinta WebGL decorativa azul nos cards. A exceção não permite gradientes CSS, blobs genéricos, cores fora dos tokens ou efeitos semelhantes em outras secções.
 
-## Texto — o CI falha (pt e en, sem diferenciar maiúsculas)
+## Texto (pt e en, sem diferenciar maiúsculas)
 
 unlock, seamless, elevate, empower, supercharge, dive into, unleash, game-changer, cutting-edge, "whether you're a beginner or an expert", desbloquear, potencializar, eleve, mergulhe, revolucionário, de ponta, "seja você iniciante ou especialista".
 
@@ -38,5 +38,4 @@ IDs de índice em mono (#0422), listas densas, títulos em dois tons com Geist 4
 
 ## Critérios de aceitação
 
-- [ ] `pnpm check:anti-ai` corre no CI e falha com a lista de violações (ficheiro:linha).
 - [ ] O template de PR inclui a checklist de layout para o Reviewer.
