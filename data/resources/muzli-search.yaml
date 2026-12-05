@@ -1,6 +1,6 @@
 # yaml-language-server: $schema=../schema.json
 name: Muzli Search
-url: https://justfreefonts.com/
+url: https://search.muz.li/
 area: build
 category: colors
 tags:

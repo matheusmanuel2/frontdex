@@ -11,8 +11,7 @@ description:
   pt: Galeria de rodapés de sites, filtráveis por tipo e estilo.
   en: Gallery of website footers you can sort by type and style.
 added: 2026-11-17
-last_checked: 2026-11-17
+last_checked: 2026-12-05
 status: active
-notes: "Scout, aprovado em lote pelo Matheus (ADR 0014). Fonte: pedido do
-  Matheus. Lida: https://www.footer.design"
+notes: "Scout, aprovado em lote pelo Matheus (ADR 0014). Fonte: pedido do Matheus. Lida: https://www.footer.design"
 id: 205

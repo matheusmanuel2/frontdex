@@ -11,12 +11,12 @@ describe('seed de data/', () => {
     expect(errors).toEqual([]);
   });
 
-  it('os 8 recursos ativos do seed passam como active', () => {
+  it('os 7 recursos ativos do seed passam como active', () => {
     const active = content.resources
       .filter((resource) => resource.status === 'active')
       .map((resource) => resource.slug);
     expect(active).toEqual(
-      expect.arrayContaining(['calligraph', 'cmux', 'kugiri', 'mobbin', 'refero', 'screensdesign', 'shaper', 'termui']),
+      expect.arrayContaining(['calligraph', 'cmux', 'kugiri', 'mobbin', 'refero', 'screensdesign', 'termui']),
     );
   });
 

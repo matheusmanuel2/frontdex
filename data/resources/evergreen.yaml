@@ -14,8 +14,7 @@ description:
   pt: Framework de UI em React criado pela Segment.
   en: React UI framework built and used by the team at Segment.
 added: 2026-11-17
-last_checked: 2026-11-17
+last_checked: 2026-12-05
 status: active
-notes: "Scout, aprovado em lote pelo Matheus (ADR 0014). Fonte:
-  brillout/awesome-react-components. Lida: https://evergreen.segment.com"
+notes: "Scout, aprovado em lote pelo Matheus (ADR 0014). Fonte: brillout/awesome-react-components. Lida: https://evergreen.segment.com"
 id: 471

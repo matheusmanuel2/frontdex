@@ -1,14 +1,12 @@
 # yaml-language-server: $schema=../schema.json
 name: PhotoFresco
-url: https://github.com/joyceworks/flowchart-react
-repo: https://github.com/wekoworks/flowchart-react
+url: https://photofresco.com/
 area: build
 category: design-tools
 tags:
   - photos
-pricing: free
-open_source: true
-license: MIT
+pricing: TODO
+open_source: TODO
 description:
   pt: Alternativa ao Photoshop no navegador, com camadas, máscaras, pincéis,
     importação e exportação de PSD.
@@ -16,7 +14,7 @@ description:
     import and export.
 added: 2026-11-17
 last_checked: 2026-11-17
-status: active
+status: draft
 notes: "Scout, aprovado em lote pelo Matheus (ADR 0014). Fonte:
   brillout/awesome-react-components. Lida:
   https://github.com/joyceworks/flowchart-react"
