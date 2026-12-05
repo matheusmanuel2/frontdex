@@ -3,18 +3,18 @@ import { describe, expect, it } from 'vitest';
 import { getUmamiWebsiteId } from './umami';
 
 describe('configuração do Umami', () => {
-  it('não expõe o ID fora de uma build de produção na Vercel', () => {
+  it('não expõe o ID fora de uma build de produção na Netlify', () => {
     expect(
       getUmamiWebsiteId({
         NODE_ENV: 'development',
-        VERCEL_ENV: 'development',
+        CONTEXT: 'dev',
         UMAMI_WEBSITE_ID: 'website-id',
       }),
     ).toBeUndefined();
     expect(
       getUmamiWebsiteId({
         NODE_ENV: 'production',
-        VERCEL_ENV: 'preview',
+        CONTEXT: 'deploy-preview',
         UMAMI_WEBSITE_ID: 'website-id',
       }),
     ).toBeUndefined();
@@ -24,10 +24,10 @@ describe('configuração do Umami', () => {
     expect(
       getUmamiWebsiteId({
         NODE_ENV: 'production',
-        VERCEL_ENV: 'production',
+        CONTEXT: 'production',
         UMAMI_WEBSITE_ID: ' website-id ',
       }),
     ).toBe('website-id');
-    expect(() => getUmamiWebsiteId({ NODE_ENV: 'production', VERCEL_ENV: 'production' })).toThrow('UMAMI_WEBSITE_ID');
+    expect(() => getUmamiWebsiteId({ NODE_ENV: 'production', CONTEXT: 'production' })).toThrow('UMAMI_WEBSITE_ID');
   });
 });

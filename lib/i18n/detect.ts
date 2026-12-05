@@ -1,12 +1,8 @@
 import { isLocale, routing, type AppLocale } from './routing';
 
-/** Países lusófonos (spec 007): sem idioma no browser, estes vão para /pt. */
-export const LUSOPHONE_COUNTRIES = new Set(['AO', 'BR', 'PT', 'MZ', 'CV', 'GW', 'ST', 'TL']);
-
 type Signals = {
   cookie?: string | null;
   acceptLanguage?: string | null;
-  country?: string | null;
 };
 
 /** Primeiro idioma do Accept-Language por ordem de qualidade (q). */
@@ -25,15 +21,13 @@ function preferredLanguage(header: string): string | undefined {
 /**
  * Escolhe o idioma de `/` (spec 007), por esta ordem:
  * 1. cookie NEXT_LOCALE; 2. Accept-Language (português → pt, outro → en);
- * 3. país (lusófonos → pt, outros → en); 4. sem sinal → pt.
+ * 3. sem sinal → pt.
  */
-export function detectLocale({ cookie, acceptLanguage, country }: Signals): AppLocale {
+export function detectLocale({ cookie, acceptLanguage }: Signals): AppLocale {
   if (cookie && isLocale(cookie)) return cookie;
 
   const language = acceptLanguage ? preferredLanguage(acceptLanguage) : undefined;
   if (language) return language === 'pt' || language.startsWith('pt-') ? 'pt' : 'en';
-
-  if (country) return LUSOPHONE_COUNTRIES.has(country.toUpperCase()) ? 'pt' : 'en';
 
   return routing.defaultLocale;
 }

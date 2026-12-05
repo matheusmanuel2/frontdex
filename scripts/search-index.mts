@@ -1,9 +1,8 @@
 /**
  * Índice Pagefind (spec 008) gerado a partir do conteúdo, antes do `next build`.
  *
- * Os registos saem dos YAML (via lib/content) e não do HTML gerado: na Vercel,
- * o build a partir do Git não deixa HTML legível nem publica ficheiros criados
- * depois do `next build`. Em `public/pagefind/` o índice entra em qualquer build.
+ * Os registos saem dos YAML (via lib/content) e não do HTML gerado, por isso
+ * não dependem do formato do build de cada hosting. Em `public/pagefind/` o índice entra em qualquer build.
  * Um índice por idioma (`pt-br`, `en`), igual ao `<html lang>` de cada rota.
  */
 import { readFileSync, rmSync } from 'node:fs';

@@ -13,10 +13,10 @@ Quem não usa Git ─► Issue Form ─► bot abre PR ┤
                                   CI passa? ── não ─► bot comenta os erros ─► contribuidor corrige
                                       │ sim
                                       ▼
-                         Review do Matheus (preview Vercel + checklist)
+                         Review do Matheus (preview Netlify + checklist)
                                       │ aprovado
                                       ▼
-                         Merge em main ─► bot atribui o ID ─► site publica
+                         Merge em main ─► bot atribui o ID ─► Matheus publica (workflow "Publicar")
 ```
 
 ## Peças
@@ -27,6 +27,7 @@ Quem não usa Git ─► Issue Form ─► bot abre PR ┤
 | Bot issue → PR | `.github/workflows/issue-to-pr.yml` + `scripts/issue-to-yaml.ts` | Converte o issue em YAML e abre o PR |
 | CI | `.github/workflows/ci.yml` | Schema, links, palavras proibidas, i18n, build, testes |
 | IDs | `.github/workflows/assign-ids.yml` + `scripts/assign-ids.ts` | Depois do merge, atribui o próximo ID e faz commit |
+| Publicar | `.github/workflows/publish.yml` | À mão, só na `main`: build e deploy de produção na Netlify e, no fim, IndexNow. Um merge não publica |
 | Link check | `.github/workflows/link-check.yml` | Semanal; abre um issue por link partido |
 | Moderação | `CODEOWNERS`, branch protection, `PULL_REQUEST_TEMPLATE.md` | Nada entra em `main` sem aprovação |
 

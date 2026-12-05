@@ -4,8 +4,8 @@ import { detectLocale } from './detect';
 
 describe('detectLocale', () => {
   it('1. o cookie vence tudo', () => {
-    expect(detectLocale({ cookie: 'en', acceptLanguage: 'pt-BR', country: 'AO' })).toBe('en');
-    expect(detectLocale({ cookie: 'pt', acceptLanguage: 'en-US', country: 'US' })).toBe('pt');
+    expect(detectLocale({ cookie: 'en', acceptLanguage: 'pt-BR' })).toBe('en');
+    expect(detectLocale({ cookie: 'pt', acceptLanguage: 'en-US' })).toBe('pt');
   });
 
   it('ignora cookies inválidos', () => {
@@ -19,20 +19,13 @@ describe('detectLocale', () => {
     expect(detectLocale({ acceptLanguage: 'en;q=0.5,pt-AO;q=0.9' })).toBe('pt');
   });
 
-  it('2. o idioma do browser vence o país', () => {
-    expect(detectLocale({ acceptLanguage: 'en-US', country: 'BR' })).toBe('en');
+  it('2. outro idioma do browser → en', () => {
+    expect(detectLocale({ acceptLanguage: 'en-US' })).toBe('en');
   });
 
-  it('3. sem idioma, o país: lusófonos → pt, outros → en', () => {
-    for (const country of ['AO', 'BR', 'PT', 'MZ', 'CV', 'GW', 'ST', 'TL']) {
-      expect(detectLocale({ country })).toBe('pt');
-    }
-    expect(detectLocale({ country: 'US' })).toBe('en');
-    expect(detectLocale({ acceptLanguage: '*', country: 'ao' })).toBe('pt');
-  });
-
-  it('4. sem sinal → pt', () => {
+  it('3. sem sinal → pt', () => {
     expect(detectLocale({})).toBe('pt');
     expect(detectLocale({ acceptLanguage: '' })).toBe('pt');
+    expect(detectLocale({ acceptLanguage: '*' })).toBe('pt');
   });
 });

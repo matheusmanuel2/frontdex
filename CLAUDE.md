@@ -31,7 +31,7 @@ Promessa: **Menos busca. Mais construção.**
 
 ## Stack (resumo — detalhe em `docs/architecture.md`)
 
-Next.js (App Router, SSG) · TypeScript strict · pnpm · Tailwind CSS v4 sobre `styles/tokens.css` · next-intl (`/pt` padrão, `/en`) · YAML + Zod em `lib/content` · Pagefind · Watermelon UI (registry shadcn) · Geist + Geist Mono · Vercel · Umami Cloud · Vitest + Playwright + axe · Lighthouse CI.
+Next.js (App Router, SSG) · TypeScript strict · pnpm · Tailwind CSS v4 sobre `styles/tokens.css` · next-intl (`/pt` padrão, `/en`) · YAML + Zod em `lib/content` · Pagefind · Watermelon UI (registry shadcn) · Geist + Geist Mono · Netlify · Umami Cloud · Vitest + Playwright + axe · Lighthouse CI.
 
 ## Ferramentas instaladas
 

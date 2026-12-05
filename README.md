@@ -24,23 +24,12 @@ pnpm install --frozen-lockfile
 pnpm dev
 ```
 
-## Preview na Vercel
+## Publicação na Netlify
 
-O índice Pagefind precisa dos HTMLs gerados no Build Output da Vercel. Para criar e publicar um preview:
-
-```sh
-pnpm vercel:build
-vercel deploy --prebuilt --yes
-```
-
-O projeto precisa estar ligado à Vercel CLI. Builds feitos diretamente pelo comando remoto ainda não geram o índice.
-
-Para publicar a build aprovada em produção:
-
-```sh
-pnpm vercel:build:prod
-vercel deploy --prebuilt --prod --yes
-```
+- **Previews:** com o repositório ligado à Netlify, cada PR recebe um deploy preview.
+- **Produção:** um merge na `main` não publica (ver `ignore` em `netlify.toml`), para controlar o que vai para o ar e poupar minutos de build. Para publicar, vá a **Actions → Publicar → Run workflow** e escolha a `main`.
+- **Secrets do GitHub:** `NETLIFY_AUTH_TOKEN`, `NETLIFY_SITE_ID` e `INDEXNOW_KEY`.
+- **Variáveis da Netlify:** `UMAMI_WEBSITE_ID` (obrigatória em produção), `INDEXNOW_KEY`, `GOOGLE_SITE_VERIFICATION` e `BING_SITE_VERIFICATION`. Estes valores aparecem no site publicado. Não os marque como secretos na Netlify, para a deteção de segredos não bloquear o build.
 
 ## Dados abertos
 
@@ -54,8 +43,8 @@ O índice completo é público e gerado a cada build a partir dos YAML, sob CC B
 - Comece por [`CLAUDE.md`](CLAUDE.md), [`specs/000-constitution.md`](specs/000-constitution.md) e [`docs/architecture.md`](docs/architecture.md).
 - Próximos passos: [`docs/next-steps.md`](docs/next-steps.md).
 - A origem canônica é configurada em `SITE_URL`; por enquanto, o valor padrão é `https://frontdex.dev`.
-- O Umami só carrega em produção na Vercel; configure `UMAMI_WEBSITE_ID` como variável do ambiente Production.
-- SEO e indexação ([spec 009](specs/009-seo-geo.md)): `GOOGLE_SITE_VERIFICATION`, `BING_SITE_VERIFICATION` e `INDEXNOW_KEY` na Vercel (Production); `INDEXNOW_KEY` também como secret do GitHub. `pnpm check:seo` corre depois do build.
+- O Umami só carrega em produção na Netlify; configure `UMAMI_WEBSITE_ID` como variável do contexto Production.
+- SEO e indexação ([spec 009](specs/009-seo-geo.md)): `GOOGLE_SITE_VERIFICATION`, `BING_SITE_VERIFICATION` e `INDEXNOW_KEY` na Netlify (Production); `INDEXNOW_KEY` também como secret do GitHub. `pnpm check:seo` corre depois do build.
 
 ---
 
