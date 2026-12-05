@@ -1,14 +1,12 @@
 # yaml-language-server: $schema=../schema.json
 name: Mermaid Design
-url: https://he-tree-react.phphe.com
-repo: https://github.com/phphe/he-tree-react
+url: https://mermaid.design/
 area: build
 category: dev-tools
 tags:
   - web
-pricing: free
-open_source: true
-license: MIT
+pricing: TODO
+open_source: TODO
 description:
   pt: Editor online de diagramas Mermaid com pré-visualização ao vivo, mais de 20
     temas e exportação em SVG ou PNG.
@@ -16,7 +14,7 @@ description:
     or PNG export.
 added: 2026-11-17
 last_checked: 2026-11-17
-status: active
+status: draft
 notes: "Scout, aprovado em lote pelo Matheus (ADR 0014). Fonte:
   brillout/awesome-react-components. Lida: https://he-tree-react.phphe.com"
 id: 743
