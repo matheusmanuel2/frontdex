@@ -13,8 +13,7 @@ description:
   pt: Cria transições fluidas entre as páginas do seu site.
   en: Creates fluid transitions between your website's pages.
 added: 2026-11-17
-last_checked: 2026-11-17
+last_checked: 2026-12-05
 status: active
-notes: "Scout, aprovado em lote pelo Matheus (ADR 0014). Fonte:
-  bradtraversy/design-resources-for-developers. Lida: https://barba.js.org/"
+notes: "Scout, aprovado em lote pelo Matheus (ADR 0014). Fonte: bradtraversy/design-resources-for-developers. Lida: https://barba.js.org/"
 id: 292
