@@ -1,0 +1,20 @@
+# yaml-language-server: $schema=../schema.json
+name: Landdding
+url: https://landdding.com/
+area: discover
+category: ui-inspiration
+tags:
+  - web
+pricing: freemium
+open_source: false
+description:
+  pt: Galeria de sites novos todos os dias, enviados pelos autores e votados pela
+    comunidade de web designers.
+  en: Daily gallery of new website designs, submitted by their makers and upvoted
+    by the web design community.
+added: 2026-12-05
+last_checked: 2026-12-05
+status: active
+notes: "Sugerido na issue #32. Preço confirmado pelo Matheus. Lida:
+  https://landdding.com/"
+id: 1358
