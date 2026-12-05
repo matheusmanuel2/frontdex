@@ -13,8 +13,7 @@ description:
   pt: Framework de testes para JavaScript, mantido no ecossistema do Facebook.
   en: JavaScript testing framework from the Facebook ecosystem.
 added: 2026-11-17
-last_checked: 2026-11-17
+last_checked: 2026-12-05
 status: active
-notes: "Scout, aprovado em lote pelo Matheus (ADR 0014). Fonte:
-  brillout/awesome-react-components. Lida: https://jestjs.io"
+notes: "Scout, aprovado em lote pelo Matheus (ADR 0014). Fonte: brillout/awesome-react-components. Lida: https://jestjs.io"
 id: 638

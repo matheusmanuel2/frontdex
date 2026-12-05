@@ -11,8 +11,7 @@ description:
   pt: Galeria selecionada à mão de sites com modo escuro.
   en: Hand-picked showcase of dark mode websites.
 added: 2026-11-17
-last_checked: 2026-11-17
+last_checked: 2026-12-05
 status: active
-notes: "Scout, aprovado em lote pelo Matheus (ADR 0014). Fonte: pedido do
-  Matheus. Lida: https://www.darkmodedesign.com"
+notes: "Scout, aprovado em lote pelo Matheus (ADR 0014). Fonte: pedido do Matheus. Lida: https://www.darkmodedesign.com"
 id: 197
