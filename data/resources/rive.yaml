@@ -14,7 +14,7 @@ description:
   en: 2D and 3D engine for games, apps and interactive UI, behind Duolingo and
     Spotify Wrapped.
 added: 2026-11-17
-last_checked: 2026-11-17
+last_checked: 2026-12-07
 status: draft
 notes: "Scout, aprovado em lote pelo Matheus (ADR 0014). Fonte:
   brillout/awesome-react-components. Lida:

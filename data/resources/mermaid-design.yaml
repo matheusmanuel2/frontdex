@@ -13,7 +13,7 @@ description:
   en: Online Mermaid diagram editor with live preview, 20+ theme presets and SVG
     or PNG export.
 added: 2026-11-17
-last_checked: 2026-11-17
+last_checked: 2026-12-07
 status: draft
 notes: "Scout, aprovado em lote pelo Matheus (ADR 0014). Fonte:
   brillout/awesome-react-components. Lida: https://he-tree-react.phphe.com"
