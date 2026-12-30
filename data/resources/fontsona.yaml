@@ -1,0 +1,15 @@
+# yaml-language-server: $schema=../schema.json
+name: "Fontsona"
+url: https://fontsona.ai/
+author: "Fontsona"
+area: build
+category: typography-tools
+tags: [ typography, css, design-systems, mcp, ai-agents ]
+pricing: freemium
+open_source: false
+description:
+  pt: "123 combinações de fontes de código aberto em layouts reais, com CSS para copiar. Também entrega as fontes que você escolheu a agentes de IA, via MCP."
+  en: "123 open-source font pairings on real layouts, with CSS to copy. Also hands the fonts you chose to AI agents, over MCP."
+added: 2026-12-31
+last_checked: 2026-12-31
+status: active
